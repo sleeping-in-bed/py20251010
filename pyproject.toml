@@ -62,6 +62,7 @@ created-by = "1.26.1"
 default-groups = "all"
 
 [tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
 minversion = "6.0"
